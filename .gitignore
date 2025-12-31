@@ -1,0 +1,15 @@
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# System
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+
+# Generated files
+# prompt_history.txt (Removed to allow tracking by agent)
+
